@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <com.example.baseandroid.widget.CircleImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="@dimen/_43sdp"
+        android:layout_height="@dimen/_43sdp"
+        android:layout_margin="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ca_ic_menu"
+        app:civ_border_color="@color/color_CED4DA"
+        app:civ_border_width="1dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_name"
+        style="@style/TextStyleNormal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/ca_color_primary"
+        app:layout_constraintBottom_toTopOf="@+id/tv_email"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/iv_avatar"
+        app:layout_constraintTop_toTopOf="@+id/iv_avatar"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="MST_3456787-195" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_email"
+        style="@style/TextStyleNormal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/color_9099A0"
+        android:textSize="@dimen/_13sdp"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_avatar"
+        app:layout_constraintEnd_toEndOf="@+id/tv_name"
+        app:layout_constraintStart_toStartOf="@+id/tv_name"
+        app:layout_constraintTop_toBottomOf="@+id/tv_name"
+        tools:text="admin@gmail.com" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_10sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_avatar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_user_profile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_user_profile" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_setting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_setting" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_referral"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_referral_code" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_invite_friends"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_invite_friends" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_search_order"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_search_order" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_report"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_report" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_system_lockup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_system_integration_lookup" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_question"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_question" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_guide"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_guide" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_contact_support"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_contact_support" />
+
+            <com.example.baseandroid.widget.CustomItemNav
+                android:id="@+id/custom_logout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:navIcon="@drawable/ca_ic_menu"
+                app:navName="@string/ca_logout" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_version"
+                style="@style/TextStyleMedium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:gravity="center"
+                android:text="@string/ca_version_app"
+                android:textSize="@dimen/_12sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
